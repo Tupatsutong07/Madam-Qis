@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#4b1726">
+<title>A Thousand Little Moments | 3DSH09</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Homemade+Apple&display=swap');
+:root{--wine:#541d2d;--wine2:#7b3448;--cream:#f7f0e5;--paper:#fffaf1;--ink:#34252a;--muted:#8d7776;--rose:#d9b8b5;--gold:#c49a62;--line:#e7d9ca;--shadow:0 18px 50px rgba(55,25,30,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif}body.locked{overflow:hidden}button,a{font:inherit}button{cursor:pointer}.serif{font-family:'Cormorant Garamond',serif}.script{font-family:'Homemade Apple',cursive}.eyebrow{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--wine2);font-weight:700}.muted{color:var(--muted)}.container{width:min(1100px,calc(100% - 36px));margin:auto}.section{padding:92px 0;position:relative}.section-head{text-align:center;max-width:680px;margin:0 auto 42px}.section-head h2{font:600 clamp(2.5rem,6vw,4.3rem)/.98 'Cormorant Garamond',serif;color:var(--wine);margin:12px 0}.section-head p{color:var(--muted);line-height:1.8}.btn{border:0;background:var(--wine);color:#fff8ee;padding:13px 21px;border-radius:999px;letter-spacing:.04em;transition:.25s;box-shadow:0 8px 22px #541d2d22}.btn:hover{background:var(--wine2);transform:translateY(-2px)}.btn.outline{background:transparent;color:var(--wine);border:1px solid var(--wine)}.small-note{font-size:.78rem;color:var(--muted);line-height:1.6}
+#intro{position:fixed;inset:0;z-index:1000;background:radial-gradient(circle at 50% 35%,#8b5260,#3a1422 75%);display:grid;place-items:center;padding:24px;transition:opacity .8s,visibility .8s}#intro.gone{opacity:0;visibility:hidden;pointer-events:none}.intro-inner{text-align:center;color:#fff7ed;max-width:600px}.intro-inner .eyebrow{color:#e7c8b6}.intro-title{font:500 clamp(2.8rem,8vw,5.7rem)/.9 'Cormorant Garamond',serif;margin:22px 0 12px}.intro-sub{color:#eadbd1;line-height:1.7}.envelope-wrap{width:min(300px,75vw);height:195px;margin:35px auto 27px;position:relative;perspective:900px;cursor:pointer;filter:drop-shadow(0 22px 20px #18071066)}.envelope{position:absolute;inset:0;background:#e8d5bb;border-radius:5px;overflow:visible}.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,#f7e9d5,#d6b996);clip-path:polygon(0 0,50% 57%,100% 0);z-index:3}.envelope:after{content:"";position:absolute;inset:0;background:linear-gradient(35deg,#d7b996,#f0dfc8);clip-path:polygon(0 100%,50% 48%,100% 100%);z-index:4}.env-flap{position:absolute;inset:0;background:#d7b996;clip-path:polygon(0 0,100% 0,50% 58%);transform-origin:top;transition:transform .7s;z-index:5}.seal{position:absolute;z-index:6;left:50%;top:54%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;background:var(--wine);color:#f6dfc4;display:grid;place-items:center;font:1.3rem 'Cormorant Garamond',serif;border:2px solid #c89c80;box-shadow:0 3px 8px #4c1a2a44}.envelope-wrap.open .env-flap{transform:rotateX(180deg);z-index:1}.envelope-wrap.open .seal{opacity:0;transition:.2s}.intro-hint{font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;color:#eadbd1}
+nav{position:sticky;top:0;z-index:50;background:#f7f0e5eF;backdrop-filter:blur(14px);border-bottom:1px solid #e7d9ca;padding:12px 0}nav .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font:600 1.45rem 'Cormorant Garamond',serif;color:var(--wine);text-decoration:none}.nav-links{display:flex;gap:18px;align-items:center;flex-wrap:wrap}.nav-links a{font-size:.73rem;text-decoration:none;color:var(--muted)}.nav-links a:hover{color:var(--wine)}.menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:20px;padding:7px 12px;color:var(--wine)}
+.hero{min-height:75vh;display:grid;place-items:center;text-align:center;padding:90px 0 80px;position:relative;overflow:hidden;background:linear-gradient(180deg,#f7f0e5,#f1e5d9)}.hero:before,.hero:after{content:"✳";position:absolute;color:#c99c8d55;font-size:9rem}.hero:before{left:4%;top:12%;transform:rotate(-18deg)}.hero:after{right:5%;bottom:9%;font-size:7rem}.hero h1{font:500 clamp(3.8rem,10vw,7.8rem)/.82 'Cormorant Garamond',serif;color:var(--wine);margin:24px 0}.hero h1 span{font-style:italic;color:var(--wine2)}.hero p{max-width:550px;margin:20px auto;color:var(--muted);line-height:1.9}.hero-stamp{display:inline-grid;place-items:center;border:1px solid var(--gold);border-radius:50%;width:78px;height:78px;color:var(--wine);font:1rem 'Cormorant Garamond',serif;transform:rotate(-12deg);margin-top:20px}
+.intro-strip{background:var(--wine);color:#f8eee2;padding:30px 0;text-align:center}.intro-strip p{font:italic 1.55rem 'Cormorant Garamond',serif;margin:0}
+.memory-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}.memory-card{background:var(--paper);border:1px solid var(--line);padding:13px;box-shadow:var(--shadow);transform:rotate(var(--tilt,0deg));transition:.3s}.memory-card:hover{transform:rotate(0) translateY(-5px)}.memory-photo{height:230px;background:linear-gradient(135deg,#ead9c7,#c7a9a0);position:relative;overflow:hidden;display:grid;place-items:center;color:#775d5b;text-align:center;padding:15px}.memory-photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}.memory-photo .placeholder{font:1.25rem 'Cormorant Garamond',serif}.memory-card h3{font:600 1.65rem 'Cormorant Garamond',serif;color:var(--wine);margin:14px 5px 3px}.memory-card p{font-size:.8rem;color:var(--muted);margin:0 5px 8px;line-height:1.6}.memory-card .chapter{font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin:8px 5px 0}
+.media-note{background:#efe2d5;border-left:3px solid var(--gold);padding:14px 17px;margin:24px auto 0;max-width:700px;color:#735e5a;font-size:.82rem;line-height:1.7}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.gallery-item{background:#fffaf1;padding:10px 10px 14px;box-shadow:var(--shadow);transform:rotate(var(--r,0deg))}.gallery-img{height:230px;background:#e5d3c4;display:grid;place-items:center;overflow:hidden;color:#816c66;text-align:center;padding:12px}.gallery-img img{width:100%;height:100%;object-fit:cover}.gallery-item p{font:1.2rem 'Cormorant Garamond',serif;color:var(--wine);margin:12px 3px 2px}.gallery-item small{font-size:.68rem;color:var(--muted);margin-left:3px}
+.playlist-panel{max-width:760px;margin:auto;background:linear-gradient(130deg,#4c1b2a,#7a4050);color:#fff4e9;border-radius:20px;padding:30px;display:grid;grid-template-columns:180px 1fr;gap:26px;align-items:center;box-shadow:var(--shadow)}.album-art{aspect-ratio:1;background:linear-gradient(145deg,#d6b9a1,#8b5360);display:grid;place-items:center;font:2rem 'Cormorant Garamond',serif;color:#fff4e9;border:8px solid #ffffff20}.playlist-panel h3{font:2.2rem 'Cormorant Garamond',serif;margin:5px 0}.playlist-panel p{color:#ead7d0;line-height:1.7;font-size:.85rem}.playlist-panel a{display:inline-block;color:#fff4e9;border:1px solid #ffffff88;border-radius:30px;padding:10px 16px;text-decoration:none;font-size:.78rem}
+.letters-section{background:#efe3d8}.letters-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:14px;max-width:900px;margin:auto}.letter{border:0;background:transparent;padding:0;min-width:0;color:var(--wine);transition:.25s}.letter:hover{transform:translateY(-7px) rotate(-2deg)}.mini-envelope{height:78px;background:#e2cbb0;position:relative;box-shadow:0 5px 12px #4b17261c;display:grid;place-items:center;margin-bottom:7px;overflow:hidden}.mini-envelope:before{content:"";position:absolute;inset:0;background:#f0dfc8;clip-path:polygon(0 0,50% 58%,100% 0)}.mini-envelope:after{content:"";position:absolute;inset:0;background:#d4b697;clip-path:polygon(0 100%,50% 48%,100% 100%)}.mini-envelope span{z-index:2;background:var(--wine);color:#f6e6d2;width:25px;height:25px;border-radius:50%;display:grid;place-items:center;font:1rem 'Cormorant Garamond',serif}.letter small{font-size:.66rem;color:var(--muted)}.letter.opened .mini-envelope{filter:grayscale(.6);opacity:.65}.letter-modal{position:fixed;inset:0;z-index:200;background:#1e1016c9;display:none;place-items:center;padding:20px}.letter-modal.show{display:grid}.letter-paper{max-width:560px;width:100%;max-height:85vh;overflow:auto;background:#fff8ed;padding:38px 32px;box-shadow:0 20px 70px #0005;position:relative;border:1px solid #d9c2a6}.letter-paper:before{content:"";position:absolute;inset:12px;border:1px solid #e8d7c4;pointer-events:none}.letter-paper h3{font:2.5rem 'Cormorant Garamond',serif;color:var(--wine);margin:10px 0}.letter-paper p{white-space:pre-wrap;line-height:1.9;color:#665253}.close-modal{position:absolute;right:18px;top:15px;border:0;background:none;font-size:1.5rem;color:var(--wine);z-index:2}
+.games{background:#f7f0e5}.game-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.game-card{background:var(--paper);border:1px solid var(--line);padding:22px;box-shadow:var(--shadow)}.game-card h3{font:1.8rem 'Cormorant Garamond',serif;color:var(--wine);margin:5px 0}.game-card p{font-size:.82rem;color:var(--muted);line-height:1.6}.game-display{background:#f0e4d8;padding:18px;margin:14px 0;min-height:90px;display:grid;place-items:center;text-align:center;font:1.25rem 'Cormorant Garamond',serif;color:var(--wine)}.game-actions{display:flex;gap:8px;flex-wrap:wrap}.game-actions button{font-size:.75rem;padding:9px 13px}.game-result{font-size:.8rem;color:var(--wine);min-height:22px;margin-top:10px}.bingo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}.bingo-cell{background:#f2e4d6;padding:12px 5px;border:1px solid #ddc9b8;font-size:.7rem;min-height:60px;color:var(--wine)}.bingo-cell.marked{background:#6f3444;color:white}.puzzle{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;width:min(250px,100%);margin:auto}.puzzle button{aspect-ratio:1;border:0;background:#d8b9a9;color:var(--wine);font:1.6rem 'Cormorant Garamond',serif}.puzzle button.blank{background:#f8eee3}
+.guestbook{background:#eaddd1}.guestbook-card{max-width:650px;margin:auto;background:var(--paper);padding:30px;box-shadow:var(--shadow);border:1px solid var(--line)}.guestbook-card label{display:block;font-size:.75rem;color:var(--muted);margin:12px 0 6px}.guestbook-card input,.guestbook-card textarea{width:100%;border:1px solid var(--line);background:#fffdf8;padding:12px;font:inherit;color:var(--ink);border-radius:4px}.guestbook-card textarea{min-height:130px;resize:vertical}.guestbook-status{font-size:.8rem;color:var(--wine);margin-top:12px;line-height:1.6}
+.final-section{background:var(--wine);color:#f8eee2;text-align:center;padding:100px 0}.final-section .eyebrow{color:#dfbda9}.final-section h2{font:500 clamp(3rem,8vw,6rem)/.9 'Cormorant Garamond',serif;margin:20px 0}.final-section p{max-width:600px;margin:20px auto;color:#e7d4cb;line-height:1.9}.final-photo{width:min(520px,90%);height:280px;margin:35px auto 25px;background:#81515b;border:10px solid #f4e9d9;display:grid;place-items:center;color:#f8eee2;padding:20px}.footer{text-align:center;padding:22px;color:var(--muted);font-size:.7rem;letter-spacing:.1em}
+.music-toggle{position:fixed;right:18px;bottom:18px;z-index:60;border:1px solid var(--gold);background:var(--paper);color:var(--wine);border-radius:50px;padding:11px 15px;box-shadow:var(--shadow);font-size:.75rem}.music-toggle span{margin-right:5px}
+@media(max-width:760px){.nav-links{display:none;position:absolute;left:0;right:0;top:55px;background:var(--cream);padding:18px 25px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.nav-links.show{display:flex}.menu-btn{display:block}.memory-grid,.game-grid{grid-template-columns:1fr}.gallery-grid{grid-template-columns:repeat(2,1fr)}.gallery-img{height:170px}.letters-grid{grid-template-columns:repeat(4,1fr)}.playlist-panel{grid-template-columns:1fr;text-align:center}.album-art{width:150px;margin:auto}.section{padding:70px 0}.memory-photo{height:210px}}
+@media(max-width:420px){.gallery-grid{grid-template-columns:1fr 1fr;gap:10px}.gallery-img{height:140px}.letters-grid{gap:9px}.mini-envelope{height:65px}.letter small{font-size:.58rem}.guestbook-card{padding:20px}.hero:before{font-size:5rem}.hero:after{font-size:4rem}}
+</style>
+</head>
+<body class="locked">
+<div id="intro">
+  <div class="intro-inner">
+    <div class="eyebrow">A little something from 3DSH09</div>
+    <div class="intro-title">For Madam<br><i>Ain Qis</i></div>
+    <p class="intro-sub">Some memories are too lovely to stay in our camera rolls.<br>We kept a few here, just for you.</p>
+    <div class="envelope-wrap" id="mainEnvelope" role="button" tabindex="0" aria-label="Open the envelope">
+      <div class="envelope"><div class="env-flap"></div><div class="seal">AQ</div></div>
+    </div>
+    <div class="intro-hint" id="introHint">Tap the envelope to open your surprise</div>
+  </div>
+</div>
+
+<nav><div class="container nav-inner">
+  <a class="brand" href="#home">3DSH09 <span style="font-style:italic">♡</span></a>
+  <button class="menu-btn" id="menuBtn">Menu ☰</button>
+  <div class="nav-links" id="navLinks">
+    <a href="#memories">Memories</a><a href="#madam">Madam's Archive</a><a href="#playlist">Playlist</a><a href="#letters">Letters</a><a href="#arcade">Mini Arcade</a><a href="#guestbook">Guestbook</a>
+  </div>
+</div></nav>
+
+<header class="hero" id="home"><div class="container">
+  <div class="eyebrow">A digital time capsule · 3DSH09</div>
+  <h1>A Thousand<br><span>Little Moments</span></h1>
+  <p>Dear Madam Ain Qis, welcome to a little corner of the internet made with love, laughter, and memories from your 3DSH09 students.</p>
+  <a class="btn" href="#memories">Let's take a trip ↓</a>
+  <div class="hero-stamp">with<br>love<br>♡</div>
+</div></header>
+<div class="intro-strip"><div class="container"><p>"A class is more than the lessons we learn. It's the little moments we collect along the way."</p></div></div>
+
+<section class="section" id="memories"><div class="container">
+  <div class="section-head"><div class="eyebrow">Chapter 01 · The memory archive</div><h2>Our Little Chapters</h2><p>Every picture has a story. Every story has a little piece of us in it. Scroll through some moments we never want to forget.</p></div>
+  <div class="memory-grid" id="memoryGrid"></div>
+  <div class="media-note"><b>For editing:</b> Put your photos in an <code>images</code> folder and update the image paths in the <code>memories</code> list near the bottom of this file. For videos, add a video chapter using the same structure or ask me to add a dedicated video gallery.</div>
+</div></section>
+
+<section class="section" id="madam" style="background:#f0e5da"><div class="container">
+  <div class="section-head"><div class="eyebrow">Chapter 02 · The candid collection</div><h2>Caught in 4K: Madam</h2><p>Little moments when Madam wasn't expecting the camera. Photo credits included, because our unofficial photographers deserve recognition too.</p></div>
+  <div class="gallery-grid" id="madamGallery"></div>
+  <p class="small-note" style="text-align:center;margin-top:25px">Replace the sample cards with real candid photos and the students who captured them.</p>
+</div></section>
+
+<section class="section" id="playlist"><div class="container">
+  <div class="section-head"><div class="eyebrow">Chapter 03 · A soundtrack for you</div><h2>If 3DSH09 Were a Playlist...</h2><p>A collection of songs chosen by your students. Each song comes with a little reason why someone thought of you.</p></div>
+  <div class="playlist-panel"><div class="album-art">3DSH09<br>♫</div><div><div class="eyebrow" style="color:#e8c5ae">Made with love</div><h3>Dear Madam, Press Play.</h3><p>A little soundtrack from the people who shared this chapter with you. Add the Spotify playlist link when it's ready.</p><a href="#" id="spotifyLink" target="_blank" rel="noopener">Open our Spotify playlist ↗</a><p class="small-note" style="color:#e6cfc8;margin-bottom:0">Playlist link is a placeholder for now. Add song suggestions and student credits in the code.</p></div></div>
+  <div id="songList" style="max-width:760px;margin:22px auto 0"></div>
+</div></section>
+
+<section class="section letters-section" id="letters"><div class="container">
+  <div class="section-head"><div class="eyebrow">Chapter 04 · Open when you're ready</div><h2>21 Little Envelopes</h2><p>Twenty-one students. Twenty-one letters. Pick any envelope. The sender's identity is a surprise until you open it.</p></div>
+  <div class="letters-grid" id="lettersGrid"></div>
+  <p class="small-note" style="text-align:center;margin-top:24px">Each envelope is shuffled when the page loads. Opened letters are marked during this visit.</p>
+</div></section>
+<div class="letter-modal" id="letterModal" role="dialog" aria-modal="true" aria-label="A letter for Madam"><div class="letter-paper">
+  <button class="close-modal" id="closeLetter" aria-label="Close">×</button><div class="eyebrow">A little note for you</div><h3 id="letterTitle">Dear Madam,</h3><p id="letterBody"></p><div class="script" id="letterSender" style="color:var(--wine);font-size:1.25rem;margin-top:22px"></div>
+</div></div>
+
+<section class="section games" id="arcade"><div class="container">
+  <div class="section-head"><div class="eyebrow">Chapter 05 · A little break</div><h2>The 3DSH09 Mini Arcade</h2><p>Madam, let's see how well you remember your students. No grades, no pressure. Just for fun.</p></div>
+  <div class="game-grid">
+    <article class="game-card"><div class="eyebrow">Game 01</div><h3>Guess Who?</h3><p>Can you recognise the student from a little clue? Replace these sample clues with real inside jokes or photo clues.</p><div class="game-display" id="guessQuestion">Press start to get your first clue.</div><div class="game-actions"><button class="btn" id="guessStart">Start guessing</button><button class="btn outline" id="guessReveal">Reveal answer</button></div><div class="game-result" id="guessResult"></div></article>
+    <article class="game-card"><div class="eyebrow">Game 02</div><h3>Who Said That?</h3><p>Some sentences are just too iconic. Guess who said the quote.</p><div class="game-display" id="quoteQuestion">"Madam, kejap..."</div><div class="game-actions" id="quoteOptions"></div><div class="game-result" id="quoteResult"></div></article>
+    <article class="game-card"><div class="eyebrow">Game 03</div><h3>Madam's Bingo</h3><p>Tap a square whenever it reminds you of a classic 3DSH09 moment.</p><div class="game-display" style="display:block"><div class="bingo-grid" id="bingoGrid"></div></div><div class="game-result" id="bingoResult">Find a row, column or diagonal!</div></article>
+    <article class="game-card"><div class="eyebrow">Game 04</div><h3>Piece by Piece</h3><p>Put the numbered tiles in order to reveal a little surprise. This starter version uses a simple number puzzle; we can later turn it into a photo puzzle.</p><div class="game-display"><div class="puzzle" id="puzzle"></div></div><div class="game-actions"><button class="btn" id="shufflePuzzle">Shuffle puzzle</button></div><div class="game-result" id="puzzleResult"></div></article>
+  </div>
+  <div class="media-note">The games currently contain sample prompts. Before publishing, replace the sample clues, quotes and answer options with real class moments. Keep the jokes kind and make sure everyone is comfortable being included.</div>
+</div></section>
+
+<section class="section guestbook" id="guestbook"><div class="container">
+  <div class="section-head"><div class="eyebrow">Chapter 06 · Before you go</div><h2>A Little Guestbook</h2><p>Madam, leave us a message to keep in this memory capsule.</p></div>
+  <form class="guestbook-card" id="guestbookForm">
+    <label for="guestName">Your name</label><input id="guestName" value="Madam Ain Qis" required>
+    <label for="guestMessage">A little message for 3DSH09</label><textarea id="guestMessage" placeholder="Dear 3DSH09..." required></textarea>
+    <button class="btn" type="submit" style="margin-top:15px">Leave a message ♡</button>
+    <div class="guestbook-status" id="guestStatus">Note: this demo does not permanently save messages. Connect a form service or backend before sharing if you want to receive her message.</div>
+  </form>
+</div></section>
+
+<section class="final-section"><div class="container">
+  <div class="eyebrow">One last thing, Madam...</div><h2>Thank you for<br>being part of<br><i>our story.</i></h2>
+  <p>We may not remember every single day, every lesson, or every little detail. But we hope you'll remember that somewhere along the way, you became part of our favourite memories.</p>
+  <div class="final-photo"><div><div style="font:2rem 'Cormorant Garamond',serif">[Our 3DSH09 group photo]</div><small>Replace this with your favourite class photograph</small></div></div>
+  <div class="script" style="font-size:1.5rem;color:#e6c5ad">With love, always — 3DSH09 ♡</div>
+</div></section>
+<footer class="footer">MADE WITH LOVE · 3DSH09 · FOR MADAM AIN QIS</footer>
+
+<button class="music-toggle" id="musicToggle"><span>♫</span><span id="musicLabel">Music: off</span></button>
+<audio id="bgMusic" loop preload="none"><source src="assets/music.mp3" type="audio/mpeg"></audio>
+
+<script>
+// ============================================================
+//  EDIT YOUR CONTENT HERE
+//  Keep photos inside a folder named "images" beside index.html.
+// ============================================================
+const memories = [
+ {title:"First Photo Together",caption:"The beginning of our little story.",image:"",chapter:"01 · The beginning"},
+ {title:"Getting Bio Book",caption:"A new book, a new chapter, and a lot to learn.",image:"",chapter:"02 · Academic survival"},
+ {title:"Imago Time",caption:"A little adventure beyond the classroom.",image:"",chapter:"03 · Outside class"},
+ {title:"CH — Curahan Hati",caption:"The conversations, the stories, and the things we shared.",image:"",chapter:"04 · From the heart"},
+ {title:"Hijacking Madam's Phone",caption:"We promise we had good intentions. Probably.",image:"",chapter:"05 · Evidence"},
+ {title:"3DSH09 Imut",caption:"A title that requires absolutely no explanation.",image:"",chapter:"06 · Certified"},
+ {title:"Jalan-jalan dengan Sepatu Roda",caption:"One of those memories that deserves its own chapter.",image:"",chapter:"07 · The adventure"}
+];
+// Add more memory objects above for upcoming videos. For a video chapter, use a video element in the card or ask for the video-gallery upgrade.
+
+const candidPhotos = [
+ {image:"",caption:"Madam in her natural habitat.",photographer:"Photographer's name"},
+ {image:"",caption:"A moment worth keeping.",photographer:"Photographer's name"},
+ {image:"",caption:"Caught in 4K, respectfully.",photographer:"Photographer's name"},
+ {image:"",caption:"A candid little memory.",photographer:"Photographer's name"},
+ {image:"",caption:"One for the archive.",photographer:"Photographer's name"},
+ {image:"",caption:"The camera roll remembers.",photographer:"Photographer's name"}
+];
+
+const songs = [
+ // Example: {title:"Song title",artist:"Artist",recommendedBy:"Student name",reason:"Why this song reminds you of Madam"}
+ {title:"Add a song here",artist:"Artist name",recommendedBy:"Student name",reason:"A little reason for choosing it."}
+];
+const spotifyPlaylistUrl = "https://open.spotify.com/"; // Replace with your actual playlist URL.
+
+// IMPORTANT: Replace each placeholder letter with the student's own message.
+// There are two Aida entries in the supplied class list; they are temporarily labelled Aida (1) and Aida (2).
+const letters = [
+ {name:"Zakwan",message:"[Zakwan's letter goes here]"},
+ {name:"Lutfil",message:"[Lutfil's letter goes here]"},
+ {name:"Fahim",message:"[Fahim's letter goes here]"},
+ {name:"Ali",message:"[Ali's letter goes here]"},
+ {name:"Trisha",message:"[Trisha's letter goes here]"},
+ {name:"Aida (1)",message:"[Aida's letter goes here — please distinguish which Aida]"},
+ {name:"Rabiatul",message:"[Rabiatul's letter goes here]"},
+ {name:"Athirah",message:"[Athirah's letter goes here]"},
+ {name:"Aishah",message:"[Aishah's letter goes here]"},
+ {name:"Zahirah",message:"[Zahirah's letter goes here]"},
+ {name:"Amila",message:"[Amila's letter goes here]"},
+ {name:"Aida (2)",message:"[Aida's letter goes here — please distinguish which Aida]"},
+ {name:"Fatin",message:"[Fatin's letter goes here]"},
+ {name:"Madihah",message:"[Madihah's letter goes here]"},
+ {name:"Atiqah",message:"[Atiqah's letter goes here]"},
+ {name:"Najwa",message:"[Najwa's letter goes here]"},
+ {name:"Sara",message:"[Sara's letter goes here]"},
+ {name:"Marha",message:"[Marha's letter goes here]"},
+ {name:"Intan",message:"[Intan's letter goes here]"},
+ {name:"Fina",message:"[Fina's letter goes here]"},
+ {name:"Husna",message:"[Husna's letter goes here]"}
+];
+
+// Replace sample game prompts with real, friendly class memories.
+const guessClues = [
+ {clue:"This student is known for: [add a funny, kind clue here].",answer:"[Student name]"},
+ {clue:"Madam might remember this student because: [add a clue].",answer:"[Student name]"}
+];
+const quotes = [
+ {quote:"“Madam, kejap...”",options:["Zakwan","Aida","Fahim"],answer:"Aida"}
+];
+const bingoItems = ["Madam says 'okay'","Someone asks a question","A phone goes missing","Group photo time","Someone says 'kejap'","A class inside joke","Madam laughs","A surprise announcement","3DSH09 being 3DSH09"];
+
+// ============================================================
+//  PAGE SETUP
+// ============================================================
+const memoryGrid=document.getElementById("memoryGrid");
+memories.forEach((m,i)=>{
+ const card=document.createElement("article");card.className="memory-card";card.style.setProperty("--tilt",i%2===0?"-1deg":"1deg");
+ const photo=m.image?`<img src="${m.image}" alt="${m.title}">`:`<div class="placeholder">Add your photo here<br><small style="font: .7rem 'DM Sans'">images/your-photo.jpg</small></div>`;
+ card.innerHTML=`<div class="memory-photo">${photo}</div><div class="chapter">${m.chapter}</div><h3>${m.title}</h3><p>${m.caption}</p>`;
+ memoryGrid.appendChild(card);
+});
+const gallery=document.getElementById("madamGallery");
+candidPhotos.forEach((p,i)=>{
+ const card=document.createElement("article");card.className="gallery-item";card.style.setProperty("--r",[-1,1,-.5,.7,-.8,.5][i%6]+"deg");
+ card.innerHTML=`<div class="gallery-img">${p.image?`<img src="${p.image}" alt="Candid photo of Madam">`:"Add candid photo here"}</div><p>${p.caption}</p><small>Captured by: ${p.photographer}</small>`;
+ gallery.appendChild(card);
+});
+document.getElementById("spotifyLink").href=spotifyPlaylistUrl;
+document.getElementById("songList").innerHTML=songs.map(s=>`<div style="padding:13px 5px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap"><div><b style="color:var(--wine)">${s.title}</b><div class="small-note">${s.artist} · Recommended by ${s.recommendedBy}</div></div><div class="small-note" style="max-width:300px">${s.reason}</div></div>`).join("");
+
+// Opening envelope and intro notification.
+const mainEnvelope=document.getElementById("mainEnvelope");
+function openIntro(){mainEnvelope.classList.add("open");document.getElementById("introHint").textContent="Ready for a little trip down memory lane?";setTimeout(()=>{if(confirm("Ready for a little trip down memory lane?")){document.getElementById("intro").classList.add("gone");document.body.classList.remove("locked");}else{document.getElementById("introHint").textContent="Take your time. Your memories will be right here ♡";}},750);}
+mainEnvelope.addEventListener("click",openIntro);mainEnvelope.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openIntro();}});
+document.getElementById("menuBtn").addEventListener("click",()=>document.getElementById("navLinks").classList.toggle("show"));
+document.querySelectorAll(".nav-links a").forEach(a=>a.addEventListener("click",()=>document.getElementById("navLinks").classList.remove("show")));
+
+// Secret letters: random order; sender revealed only after opening.
+const lettersGrid=document.getElementById("lettersGrid"),letterModal=document.getElementById("letterModal");
+const shuffled=[...letters].sort(()=>Math.random()-.5);
+shuffled.forEach((entry,i)=>{
+ const btn=document.createElement("button");btn.className="letter";btn.innerHTML=`<div class="mini-envelope"><span>♡</span></div><small>Envelope ${String(i+1).padStart(2,"0")}</small>`;
+ btn.addEventListener("click",()=>{
+  document.getElementById("letterTitle").textContent="A letter for Madam";
+  document.getElementById("letterBody").textContent=entry.message;
+  document.getElementById("letterSender").textContent="— "+entry.name;
+  letterModal.classList.add("show");btn.classList.add("opened");
+ });
+ lettersGrid.appendChild(btn);
+});
+document.getElementById("closeLetter").addEventListener("click",()=>letterModal.classList.remove("show"));
+letterModal.addEventListener("click",e=>{if(e.target===letterModal)letterModal.classList.remove("show");});
+
+// Game 1: Guess Who.
+let currentClue=null;
+document.getElementById("guessStart").addEventListener("click",()=>{
+ currentClue=guessClues[Math.floor(Math.random()*guessClues.length)];
+ document.getElementById("guessQuestion").textContent=currentClue.clue;
+ document.getElementById("guessResult").textContent="Who do you think it is?";
+});
+document.getElementById("guessReveal").addEventListener("click",()=>{
+ document.getElementById("guessResult").textContent=currentClue?"It's "+currentClue.answer+"!":"Start the game first.";
+});
+
+// Game 2: Who said that?
+let quoteIndex=0;
+function showQuote(){
+ const q=quotes[quoteIndex%quotes.length];document.getElementById("quoteQuestion").textContent=q.quote;
+ const options=document.getElementById("quoteOptions");options.innerHTML="";
+ q.options.forEach(option=>{const b=document.createElement("button");b.className="btn outline";b.textContent=option;b.addEventListener("click",()=>{document.getElementById("quoteResult").textContent=option===q.answer?"Correct! You know your 3DSH09! ♡":"Not quite! Try another answer.";});options.appendChild(b);});
+}
+showQuote();
+
+// Game 3: bingo.
+const bingoGrid=document.getElementById("bingoGrid");let bingoMarks=new Set();
+bingoItems.forEach((item,i)=>{const b=document.createElement("button");b.className="bingo-cell";b.textContent=item;b.addEventListener("click",()=>{b.classList.toggle("marked");b.classList.contains("marked")?bingoMarks.add(i):bingoMarks.delete(i);document.getElementById("bingoResult").textContent=bingoMarks.size+" / 9 memories marked!";});bingoGrid.appendChild(b);});
+
+// Game 4: simple 3x3 sliding number puzzle.
+const puzzle=document.getElementById("puzzle");let tiles=[1,2,3,4,5,6,7,8,0];
+function drawPuzzle(){puzzle.innerHTML="";tiles.forEach((n,i)=>{const b=document.createElement("button");b.textContent=n||"";if(!n)b.classList.add("blank");b.addEventListener("click",()=>moveTile(i));puzzle.appendChild(b);});}
+function moveTile(i){const blank=tiles.indexOf(0);const adjacent=[blank-3,blank+3,...(blank%3!==0?[blank-1]:[]),...(blank%3!==2?[blank+1]:[])];if(adjacent.includes(i)){[tiles[i],tiles[blank]]=[tiles[blank],tiles[i]];drawPuzzle();document.getElementById("puzzleResult").textContent=tiles.join("")==="123456780"?"You did it! A little 3DSH09 champion. ♡":"";}}
+function shuffleTiles(){for(let i=0;i<100;i++){const blank=tiles.indexOf(0);const choices=[blank-3,blank+3,...(blank%3!==0?[blank-1]:[]),...(blank%3!==2?[blank+1]:[])].filter(x=>x>=0&&x<9);const pick=choices[Math.floor(Math.random()*choices.length)];[tiles[pick],tiles[blank]]=[tiles[blank],tiles[pick]];}drawPuzzle();document.getElementById("puzzleResult").textContent="Put the numbers in order!";}
+document.getElementById("shufflePuzzle").addEventListener("click",shuffleTiles);drawPuzzle();
+
+// Guestbook demo: does not transmit or permanently save entries.
+document.getElementById("guestbookForm").addEventListener("submit",e=>{e.preventDefault();const name=document.getElementById("guestName").value.trim();const msg=document.getElementById("guestMessage").value.trim();if(!name||!msg)return;document.getElementById("guestStatus").textContent="Thank you, "+name+". Your message is ready — connect a form service to send it to the class.";});
+
+// Optional background music. Add your own permitted audio file at assets/music.mp3.
+const audio=document.getElementById("bgMusic"),musicBtn=document.getElementById("musicToggle");
+musicBtn.addEventListener("click",async()=>{if(audio.paused){try{await audio.play();document.getElementById("musicLabel").textContent="Music: on";}catch(e){document.getElementById("musicLabel").textContent="Add music file";}}else{audio.pause();document.getElementById("musicLabel").textContent="Music: off";}});
+</script>
+</body>
+</html>
